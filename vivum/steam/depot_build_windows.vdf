@@ -1,0 +1,14 @@
+"DepotBuild"
+{
+	"DepotID" "YOUR_WINDOWS_DEPOT_ID"
+
+	"FileMapping"
+	{
+		// Ship the unpacked Windows build as the depot content root.
+		"LocalPath" "win-unpacked\*"
+		"DepotPath" "."
+		"recursive" "1"
+	}
+
+	"FileExclusion" "*.pdb"
+}
